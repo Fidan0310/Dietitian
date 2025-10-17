@@ -1,0 +1,49 @@
+.close svg {
+  width: 30px;
+  height: 50px;
+  stroke: black;       /* xəttin rəngi */
+  cursor: pointer;     /* mouse üzərinə gələndə əl şəklinə çevrilir */
+  transition: 0.3s;
+}
+
+.close svg:hover {
+  stroke: rgb(7, 53, 7);         /* hover zamanı rəng dəyişsin */
+  transform: scale(1.1); /* bir az böyüsün */
+}
+.close{
+    display: flex;
+    justify-content: end;
+    margin-right: 10px;
+}
+.demo h1{
+    font-weight: 100;
+    font-size: 50px;
+    margin-bottom: 10px;
+    
+}
+.demo p{
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    color: #333;
+    cursor: text;
+    font-size: 14px;
+    margin-bottom: 60px;
+    
+}
+.demo button{
+    background-color: rgb(17, 93, 17);
+    height: 48px;
+    width: 190px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border: solid rgb(17, 93, 17);
+}
+.demo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 180px;
+}

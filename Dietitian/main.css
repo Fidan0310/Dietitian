@@ -1,0 +1,408 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    width: 100%;
+}
+
+.name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #0c3d3b;
+    cursor: pointer;
+}
+
+.title {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-family: 'Lora', serif;
+    letter-spacing: 2px;
+    font-size: 17px;
+    font-weight: 50;
+    cursor: pointer;
+    transition: 0.3;
+}
+.list li:hover{
+    opacity: 0.9;
+    a{
+        color: #146562;
+    }
+}
+
+a {
+    text-decoration: none;
+    color: #0c3d3b;
+}
+
+.log-in h1 {
+    font-family: 'Lora', serif;
+    letter-spacing: 2px;
+    padding-top: 8px;
+    font-weight: 50;
+    font-size: 17px;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin-inline: auto; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.log-in {
+    justify-self: flex-end;
+    flex-direction: row;
+    gap: 10px;
+    display: flex;
+    padding-bottom: 20px;
+
+}
+
+.logo {
+    margin: 35px 0 0 0;
+}
+.right-header {
+    margin: 35px 0 0 0; 
+}
+
+
+.image {
+    position: relative;
+    width: calc(100% - 20px);
+    height: 600px;
+    object-fit: cover;
+    background-attachment: fixed;
+}
+
+.blur-box {
+    position: absolute;
+    background-color: #ffffff;
+    opacity: 0.8;
+    width: 450px;
+    height: 600px;
+    left: 140px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.content {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 35px 0 0 0; 
+}
+
+.text01 h2 {
+    color: #092221;
+    width: 75%;
+    font-weight: 100;
+    font-size: 34px;
+    left: 60px;
+    position: relative;
+}
+
+.book-ses {
+    background-color: transparent;
+    width: 200px;
+    height: 50px;
+    margin-top: 30px;
+    border-style: solid;
+    border-color: #103635;
+    border-radius: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-ses h3 {
+    color: #0c3d3b;
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 50;
+}
+
+.book-ses:hover {
+    background-color: #092221;
+    opacity: none;
+     h3{
+        color: #ffffff;
+    }
+}
+.sm {
+    position: fixed;
+    top: 50%;
+    right: 70px; 
+    z-index: 10; 
+}
+
+.smedia {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.smedia img {
+    width: 28px;
+    height: 28px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.smedia img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+
+.uzun{
+    height: 1000px; 
+    /* sillllllllllllllllllllllllllllllllllllllllllll */
+}
+.amy-img{
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+.amy {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* responsiv üçün vacib */
+    position: relative;
+    left: 140px;
+}
+
+h3{
+    font-size: 25px;
+    font-weight: 100;
+    color: #103635; 
+}
+.meet p{
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #333;
+    max-width: 400px;
+    width: 100%;
+    line-height: 30px;
+}
+.meet{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    margin-left: 80px;
+    margin-top: 80px;
+}
+.read-but {
+    background-color: transparent;
+    width: 200px;
+    height: 50px;
+    margin-top: 30px;
+    border-style: solid;
+    border-color: #103635;
+    border-radius: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.read-but h3{
+    color: #0c3d3b;
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 50;
+}
+.read-but:hover {
+    background-color: #092221;
+    opacity: none;
+     h3{
+        color: #ffffff;
+    }
+}
+.bread-img{
+    width: 450px;
+    height: auto;
+    margin-top: 30px;
+}
+.light-green{
+    background-color: rgb(187, 206, 187);
+    width: 100% ;
+    height: 580px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.white-box{
+    background-color: #ffffff;
+    margin: 30px 100px 0px 100px ;
+    width: 700px;
+    height: 244px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.text02{
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+ padding-left: 100px;
+ line-height: 50px;
+}
+p {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: #275b31;
+    line-height: 30px;
+    
+}
+.book-now {
+    background-color:#275b31;;
+    width: 100px;
+    height: 35px;
+    margin-top: 30px;
+    border-style: solid;
+    border-color: #275b31;
+    border-radius: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-now h3 {
+    color: #ffffff;
+    font-family: 'Lora', serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 50;
+}
+
+.book-now:hover {
+    background-color: transparent;
+    opacity: none;
+     h3{
+        color:#275b31;
+    }
+}
+.let-img{
+    width: 600px;
+    height: auto;
+}
+.lettuce{
+    margin: 100px 0 0 60px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* responsiv üçün vacib */
+}
+.tip p{
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #333;
+    max-width: 400px;
+    width: 100%;
+    line-height: 30px;
+}
+.tip{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    margin-left: 80px;
+    margin-top: 170px;
+}
+.dark-green02{
+     background-color: #16331c;
+     height: 200px;
+     width: 100%;
+     margin-top: 60px;
+     display: flex;
+     margin-bottom: 30px;
+}
+.logo02 {
+    margin: 35px 60px 0px 60px;
+}
+
+.name02 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.title02 {
+   font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+}
+
+.list02 {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-family: 'Lora', serif;
+    letter-spacing: 2px;
+    font-size: 17px;
+    font-weight: 50;
+    cursor: pointer;
+    transition: 0.3;
+    margin-top: 30px;
+}
+.list02 li:hover{
+    opacity: 0.9;
+    a{
+        color: #d0e4d6;
+    }
+}
+
+.list02 a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+
+.sm02 {
+    justify-self: flex-end;
+    flex-direction: row;
+    gap: 10px;
+    display: flex;
+
+}
+.smedia02{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+.right-header02 {
+    margin: 50px 0px 0px 600px;
+}
+.dark-container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}

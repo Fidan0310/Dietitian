@@ -1,0 +1,562 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    width: 100%;
+}
+
+.logo01 {
+    margin: 35px 60px 0px 60px;
+}
+
+.name01 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #0c3d3b;
+    cursor: pointer;
+}
+
+.title01 {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.list01 {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-family: 'Lora', serif;
+    letter-spacing: 2px;
+    font-size: 17px;
+    font-weight: 50;
+    cursor: pointer;
+    transition: 0.3;
+}
+.list01 li:hover{
+    opacity: 0.9;
+    a{
+        color: #146562;
+    }
+}
+
+.list01 a {
+    text-decoration: none;
+    color: #0c3d3b;
+}
+.log-in01 a{
+    color: #0c3d3b;
+    text-decoration: none;
+}
+.log-in01 h1 {
+    font-family: 'Lora', serif;
+    letter-spacing: 2px;
+    padding-top: 8px;
+    font-weight: 50;
+    font-size: 17px;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.log-in01 {
+    justify-self: flex-end;
+    flex-direction: row;
+    gap: 10px;
+    display: flex;
+    padding-bottom: 20px;
+
+}
+.right-header01 {
+    margin: 35px 60px 0px 60px;
+}
+.light-green01{
+    background-color: rgb(187, 206, 187);
+    width: 100% ;
+    height: 280px;
+    margin-inline: 60px;
+    margin-top: 30px;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+}
+.about p{
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #333;
+    width: 570px;
+    line-height: 30px;
+}
+.about h1{
+    font-size: 50px;
+    font-weight: 100;
+    color: #103635; 
+    margin-top: 60px;
+}
+.sm01 {
+    position: fixed;
+    top: 50%;
+    right: 20px; 
+    z-index: 10; 
+}
+
+.smedia01 {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    position: relative;
+    bottom: 100px;
+   
+}
+
+.smedia01 img {
+    width: 28px;
+    height: 28px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.smedia01 img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+.boxs{
+    height: 990px;
+    width: 100%;
+    margin-inline: 180px;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left:100px ;
+}
+.box01{
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+    border: solid #103635 1px;
+}
+.box02{
+    border: solid #103635 1px;
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+}
+.box02{
+    border: solid #103635 1px;
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+}
+.box03{
+    border: solid #103635 1px;
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+}
+.box04{
+    border: solid #103635 1px;
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+}
+.box05{
+    border: solid #103635 1px;
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+}
+.box06{
+    border: solid #103635 1px;
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+}
+.image{
+    width: 300px;
+    height: auto;
+}
+.sell h2{
+    font-weight: 100;
+    color: #103635;
+    letter-spacing: 1px;
+    font-size: 25px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.sell hr{
+    width: 250px;
+    border: #91c191 solid 1px;
+    display: flex;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.sell p{
+    margin-left: 30px;
+    margin-top: 20px;
+    line-height: 40px;
+    letter-spacing: 1px;
+    font-weight: 100;
+}
+.book{
+    background-color: #16331c;
+    width: 150px;
+    height: 40px;
+    border: #16331c;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.book h3{
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 100;
+    letter-spacing: 1px;
+    font-family: 'Lora', serif;
+}
+.book a{
+    text-decoration: none;
+}
+.sell{
+    text-decoration: none;
+}
+.dark-green02{
+     background-color: #16331c;
+     height: 200px;
+     width: 100%;
+     margin-top: 60px;
+     display: flex;
+     margin-bottom: 30px;
+}
+.logo02 {
+    margin: 35px 60px 0px 60px;
+}
+
+.name02 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.title02 {
+   font-family: 'Lora', serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+}
+
+.list02 {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-family: 'Lora', serif;
+    letter-spacing: 2px;
+    font-size: 17px;
+    font-weight: 50;
+    cursor: pointer;
+    transition: 0.3;
+    margin-top: 30px;
+}
+.list02 li:hover{
+    opacity: 0.9;
+    a{
+        color: #d0e4d6;
+    }
+}
+
+.list02 a {
+    text-decoration: none;
+    color: #ffffff;
+}
+.container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.sm02 {
+    justify-self: flex-end;
+    flex-direction: row;
+    gap: 10px;
+    display: flex;
+
+}
+.smedia02{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+.right-header02 {
+    margin: 50px 0px 0px 600px;
+}
+
+@media (max-width: 1200px) {
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+
+    .right-header01 {
+        margin: 35px 40px 0 40px;
+    }
+
+    .light-green01 {
+        margin-inline: 30px;
+    }
+
+    .boxs {
+        margin-inline: 100px;
+        padding-left: 0;
+        justify-content: center;
+    }
+
+    .box01, .box02, .box03, .box04, .box05, .box06 {
+        width: 280px;
+    }
+}
+
+
+@media (max-width: 992px) {
+    header .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .right-header01 {
+        margin: 0;
+        text-align: center;
+    }
+
+    .list01 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .log-in01 {
+        justify-content: center;
+    }
+
+    .light-green01 {
+        margin-inline: 20px;
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .about h1 {
+        font-size: 40px;
+    }
+
+    .about p {
+        width: 80%;
+    }
+
+    .boxs {
+        margin: 40px auto;
+        padding: 0;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .box01, .box02, .box03, .box04, .box05, .box06 {
+        width: 260px;
+        height: auto;
+    }
+
+    .image {
+        width: 100%;
+        height: auto;
+    }
+
+    .sm01 {
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .smedia01 {
+        flex-direction: row;
+        justify-content: center;
+        gap: 15px;
+        bottom: 0;
+    }
+
+    footer .dark-green02 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 40px 0;
+        gap: 20px;
+    }
+
+    .right-header02 {
+        margin: 0;
+    }
+
+    .list02 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .sm02 {
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .name01 {
+        font-size: 1.8rem;
+    }
+
+    .title01 {
+        font-size: 0.9rem;
+    }
+
+    .about h1 {
+        font-size: 35px;
+    }
+
+    .about p {
+        font-size: 15px;
+        line-height: 26px;
+        width: 85%;
+    }
+
+    .boxs {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px auto;
+    }
+
+    .box01, .box02, .box03, .box04, .box05, .box06 {
+        width: 85%;
+        max-width: 350px;
+    }
+
+    .book {
+        width: 120px;
+        height: 38px;
+    }
+
+    .book h3 {
+        font-size: 13px;
+    }
+
+    .dark-green02 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .name02 {
+        font-size: 1.8rem;
+    }
+
+    .list02 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .logo01 {
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .right-header01 {
+        margin: 0;
+    }
+
+    .list01 {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .about h1 {
+        font-size: 30px;
+        margin-top: 30px;
+    }
+
+    .about p {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .boxs {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px auto;
+        gap: 25px;
+    }
+
+    .box01, .box02, .box03, .box04, .box05, .box06 {
+        width: 90%;
+        height: auto;
+    }
+
+    .image {
+        width: 100%;
+        height: auto;
+    }
+
+    .book {
+        width: 100px;
+        height: 35px;
+    }
+
+    .book h3 {
+        font-size: 12px;
+    }
+
+    .dark-green02 {
+        height: auto;
+        padding: 30px 0;
+    }
+
+    .logo02 {
+        text-align: center;
+    }
+
+    .list02 {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .smedia02 {
+        justify-content: center;
+        gap: 15px;
+    }
+}
